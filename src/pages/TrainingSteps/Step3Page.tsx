@@ -414,7 +414,7 @@ export function Step3Page({
                                 </label>
                                 <input
                                     disabled
-                                    value={26}
+                                    value={63}
                                     id="input_shape"
                                     type="number"
                                     className="w-full p-2 border rounded-r opacity-75 cursor-not-allowed" />
